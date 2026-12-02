@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+DV_Project/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
